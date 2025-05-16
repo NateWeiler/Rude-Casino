@@ -1,0 +1,33 @@
+body {
+    background: #1a1a2e;
+    color: white;
+    font-family: 'Arial', sans-serif;
+}
+
+.ad-banner {
+    padding: 10px;
+    text-align: center;
+    background: #0f3460;
+}
+
+.poker-table {
+    background: #16213e;
+    border-radius: 10px;
+    padding: 20px;
+    margin: 20px auto;
+    max-width: 800px;
+}
+
+.controls {
+    margin-top: 20px;
+    text-align: center;
+}
+
+.bet-btn {
+    background: #e94560;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    margin: 5px;
+    cursor: pointer;
+}

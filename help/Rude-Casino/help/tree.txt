@@ -1,0 +1,24 @@
+rude-casino/
+├── app/
+│   ├── __init__.py
+│   ├── routes.py
+│   ├── models.py
+│   ├── forms.py
+│   ├── games/
+│   │   ├── poker.py
+│   │   └── slots.py
+│   ├── static/
+│   │   ├── css/
+│   │   │   └── main.css
+│   │   ├── js/
+│   │   │   └── main.js
+│   │   └── ads/
+│   ├── templates/
+│   │   ├── base.html
+│   │   ├── index.html
+│   │   ├── poker.html
+│   │   └── slots.html
+├── config.py
+├── requirements.txt
+├── run.py
+└── install.sh

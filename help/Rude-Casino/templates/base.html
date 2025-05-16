@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Rude Casino - {% block title %}{% endblock %}</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/main.css') }}">
+</head>
+<body>
+    <div class="ad-banner top">
+        <a href="https://{{ ads.top_banner }}" target="_blank">
+            <img src="{{ url_for('static', filename='ads/top_banner.png') }}">
+        </a>
+    </div>
+    
+    <div class="content">
+        {% block content %}{% endblock %}
+    </div>
+    
+    <div class="ad-banner bottom">
+        <a href="https://{{ ads.side_banner }}" target="_blank">
+            <img src="{{ url_for('static', filename='ads/side_banner.png') }}">
+        </a>
+    </div>
+    
+    <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+</html>
